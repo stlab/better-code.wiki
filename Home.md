@@ -25,3 +25,4 @@
 
 ### Other
 
+- [Early start of book structure](https://github.com/sean-parent/sean-parent.github.io/tree/master/better-code)
