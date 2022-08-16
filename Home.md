@@ -27,3 +27,8 @@
 
 - [Early start of book structure](https://github.com/sean-parent/sean-parent.github.io/tree/master/better-code)
 - [Contribution from @FelixPetriconi for concurrency chapter](https://github.com/sean-parent/sean-parent.github.io/pull/10)
+
+### Reference
+
+- [More is Different by Phil Anderson](https://cse-robotics.engr.tamu.edu/dshell/cs689/papers/anderson72more_is_different.pdf)
+- [Naming and documentation post by Dave](https://github.com/boostorg/mpl/pull/70https://forums.swift.org/t/protocol-naming/59453/5)
