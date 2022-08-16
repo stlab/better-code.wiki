@@ -2,3 +2,26 @@
 
 - [Repository](https://github.com/stlab/better-code)
 - [Website](https://stlab.github.io/better-code/)
+
+## Prior materials
+
+### Talks
+
+- [Better Code](https://sean-parent.stlab.cc/papers-and-presentations/#better-code)
+- [Better Code: Relationships](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-relationships)
+- [Better Code: Runtime Polymorphism](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-runtime-polymorphism)
+- [Better Code: Concurrency](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-concurrency)
+- [Better Code: Data Structures](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-data-structures)
+- [Goal: Implement Complete & Efficient Types](https://sean-parent.stlab.cc/papers-and-presentations/#goal-implement-complete--efficient-types)
+- [C++ Seasoning](https://sean-parent.stlab.cc/papers-and-presentations/#c-seasoning)
+- [Inheritance Is The Base Class of Evil](https://sean-parent.stlab.cc/papers-and-presentations/#inheritance-is-the-base-class-of-evil)
+- [Value Semantics and Concept-based Polymorphism](https://sean-parent.stlab.cc/papers-and-presentations/#value-semantics-and-concept-based-polymorphism)
+
+### Course Notes
+
+- [Slide](http://sean-parent.stlab.cc/notebook/)
+- [Source material](https://github.com/sean-parent/notebook)
+- [Notebooks in binder](https://mybinder.org/v2/gh/sean-parent/notebook/master?urlpath=lab) -- Currently jupytext doesn't look to be working on binder so source only
+
+### Other
+
