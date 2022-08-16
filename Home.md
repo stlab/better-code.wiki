@@ -31,4 +31,4 @@
 ### Reference
 
 - [More is Different by Phil Anderson](https://cse-robotics.engr.tamu.edu/dshell/cs689/papers/anderson72more_is_different.pdf)
-- [Swift naming and documentation thread](https://forums.swift.org/t/protocol-naming/59453/5)
+- [Swift naming and documentation thread](https://forums.swift.org/t/protocol-naming/59453/5) (several posts by Dave)
