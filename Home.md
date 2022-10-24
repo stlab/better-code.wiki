@@ -5,6 +5,7 @@
 - [Presentation template](https://github.com/stlab/better-code/raw/main/materials/STLab%20Presentation%20Template.key)
 - Slides
   - [Introduction](https://www.icloud.com/keynote/0e2yz25E7DZg1AvM4LbNZow8g#Better_Code_-_Chapter_1)
+  - [Algorithms](https://www.icloud.com/keynote/0c5m0tmzGza-JmfmyoOAWeA3w#better-code-algorithms)
 
 ## Prior materials
 
