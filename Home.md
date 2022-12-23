@@ -14,7 +14,7 @@
 ### Talks
 
 - [Better Code](https://sean-parent.stlab.cc/papers-and-presentations/#better-code)
-- [Better Code: Relationships](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-relationships)
+- [Better Code: Relationships](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-relationships) ([notes](https://github.com/stlab/better-code/wiki/Notes-on-Better-Code:-Relationships))
 - [Better Code: Runtime Polymorphism](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-runtime-polymorphism)
 - [Better Code: Concurrency](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-concurrency)
 - [Better Code: Data Structures](https://sean-parent.stlab.cc/papers-and-presentations/#better-code-data-structures)
