@@ -16,3 +16,5 @@ Some thoughts on [this presentation](https://youtu.be/ejF6qqohp3M):
 - Then it goes on to say that constraints are related to implication without describing what that relationship is.  Why so vague?  If a is a constraint for b, then b implies a; it's that simple! 
 
 - [Here](https://youtu.be/ejF6qqohp3M?t=453) there is a presentation of a notation that seems to conflict with the initial definition of a relation being a set of *ordered pairs* mapping entities from a domain to a range.  The diagram shows three entities, not a pair.  Where are the domain and range?
+
+- [Here](https://youtu.be/ejF6qqohp3M?t=541) directionality is added to the diagram and it is stated that (entities) “b and c implies a.” What other kind of entities can imply other entities? Only logical assertions, i.e. predicates, i.e. relationships.  So this description only makes sense if the entities are themselves relationships.  I don't know what's being aimed for, but it doesn't make any sense to me.
