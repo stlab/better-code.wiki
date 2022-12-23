@@ -10,3 +10,4 @@ Some thoughts on [this presentation](https://youtu.be/ejF6qqohp3M):
 
 - On constraints [this example](https://youtu.be/ejF6qqohp3M?t=402) doesn't illustrate clearly how the dependent thing is a relationship: what are the related entities in ”for the result of division to be well-defined?”  It's just not obvious on its face.  I could see, for example, ”b <= a is required for a % b == 0 (a to be divisible by b) where a, b are natural numbers.”  b <= a is the constraint and the dependent relationship is a is divisible by b.  But that doesn't make a very compelling case for the importance of constraints.  So it's unclear what you're getting at by defining the term.
 
+- Then it goes on to say that constraints are related to implication without describing what that relationship is.  Why so vague?  If a is a constraint for b, then b implies a; it's that simple! 
