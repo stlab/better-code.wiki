@@ -18,3 +18,9 @@ Some thoughts on [this presentation](https://youtu.be/ejF6qqohp3M):
 - [Here](https://youtu.be/ejF6qqohp3M?t=453) there is a presentation of a notation that seems to conflict with the initial definition of a relation being a set of *ordered pairs* mapping entities from a domain to a range.  The diagram shows three entities, not a pair.  Where are the domain and range?
 
 - [Here](https://youtu.be/ejF6qqohp3M?t=541) directionality is added to the diagram and it is stated that (entities) “b and c implies a.” What other kind of entities can imply other entities? Only logical assertions, i.e. predicates, i.e. relationships.  So this description only makes sense if the entities are themselves relationships.  I don't know what's being aimed for, but it doesn't make any sense to me.
+
+- [The use of “severed”](https://youtu.be/ejF6qqohp3M?t=625) to describe what can happen when a thing is copied is confusing.  In the example, there was a relationship between you and your wife, which was maintained, not severed, when you were cloned.  The question is whether the relationship is copied along with the value of “you.”  
+
+  IMO the section fails to make the clarifying distinction between values and objects (i.e. memory regions).  If moving a value severs a relationship, it's because the relationship existed or was represented between objects, not between values.  If we “clone” you by copying a person value and the "is married to" relationship is recorded in a hash table that's keyed on person values, then that clone is not a different entity from the original person. 
+
+  In general, recording relationships based on objects, i.e. addresses, means working with pointers, which is doable but generally fraught, and I think better code ought to be discouraging that.  Other representations of identity are generally more stable and definitely safer.
