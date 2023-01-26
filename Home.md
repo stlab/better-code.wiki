@@ -22,7 +22,7 @@
 - [C++ Seasoning](https://sean-parent.stlab.cc/papers-and-presentations/#c-seasoning)
 - [Inheritance Is The Base Class of Evil](https://sean-parent.stlab.cc/papers-and-presentations/#inheritance-is-the-base-class-of-evil)
 - [Value Semantics and Concept-based Polymorphism](https://sean-parent.stlab.cc/papers-and-presentations/#value-semantics-and-concept-based-polymorphism)
-- Ordering Relations [slides](https://www.icloud.com/keynote/0330ifOhyj_vYpAx9F_A8jZ9Q#strictweak) and [article](https://web.archive.org/web/20120422220137/http://cpp-next.com/archive/2010/02/order-i-say/) in particular, what is a strict weak ordering?
+- Ordering Relations [slides](https://github.com/stlab/better-code/files/10512961/strictweak.key.zip) and [article](https://web.archive.org/web/20120422220137/http://cpp-next.com/archive/2010/02/order-i-say/) in particular, what is a strict weak ordering?
 
 ### Course Notes
 
