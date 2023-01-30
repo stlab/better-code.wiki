@@ -3,7 +3,7 @@
 - [Repository](https://github.com/stlab/better-code)
 - [Website](https://stlab.github.io/better-code/)
 - [Presentation template](https://github.com/stlab/better-code/raw/main/materials/STLab%20Presentation%20Template.key)
-- Adobe color palette ([download](https://adobe.enterprise.slack.com/files/U024R0HDSSW/F048LJQCE3B/adobe.clr), [installation instructions](https://primer.style/presentations/assets/color-palette))
+- Adobe color palette ([download](https://files.slack.com/files-pri/T23RE8G4F-F048LJQCE3B/download/adobe.clr?origin_team=T024KQMLM), [installation instructions](https://primer.style/presentations/assets/color-palette))
 - Slides
   - [Introduction](https://www.icloud.com/keynote/0e2yz25E7DZg1AvM4LbNZow8g#Better_Code_-_Chapter_1)
   - [Algorithms](https://www.icloud.com/keynote/0c5m0tmzGza-JmfmyoOAWeA3w#better-code-algorithms)
